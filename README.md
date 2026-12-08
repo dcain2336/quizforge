@@ -1,5 +1,11 @@
 # QuizForge 🔥
 
+> **Part 1 of 3 in a series.** `quizforge` (this repo) is the v1 built for
+> Build With AI: Basics. It was extended as `quizforge-live` (GenAI Works
+> Open Agent Hackathon 2026, Wildcard) and ported as `quizforge-otari`
+> (Mozilla Otari Devs Wilding). Three repos, three contests, one product
+> line — start here only if you want the original proof of concept.
+
 **Paste study material → get a study guide, a graded quiz, an answer key, and a spaced-repetition review plan.**
 
 QuizForge is a proof-of-concept built fresh for the **Build With AI: Basics** hackathon. It turns the study text you already have — notes, a textbook section, an exam guide — into active self-testing, which beats re-reading every time.
